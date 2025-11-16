@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>灵魔理留言网站</title>
+		<style>
+			body {
+				margin: 0;
+				width: 100vw;
+				height: 100vh;
+				background: url('img/bg1.jpg') no-repeat;
+				background-size: 100% auto;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+
+			.flexsb {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+			}
+
+			.box {
+				width: 85%;
+				height: 85%;
+				background: linear-gradient(135deg,
+					rgba(87, 194, 255, 0.5) 0%,
+					rgba(247, 112, 184, 0.5) 50%,
+					rgba(140, 114, 236, 0.5) 100%);
+				background-size: 200% 200%;
+				animation: shine 3s infinite linear;
+				border-radius: 12px;
+				position: relative;
+				overflow: hidden;
+				box-shadow: inset 0 0 15px rgb(255, 255, 255);
+			}
+
+			@keyframes shine {
+				0% {
+					background-position: 0% 0%;
+				}
+
+				50% {
+					background-position: 100% 100%;
+				}
+
+				100% {
+					background-position: 0% 0%;
+				}
+			}
+
+			.container {
+				position: absolute;
+				width: 100%;
+				height: 100%;
+				box-sizing: border-box;
+				padding: 0 3%;
+			}
+
+			.container>div {
+				width: 29%;
+				background: rgba(255, 255, 255, .2);
+				height: 80%;
+				border-radius: 20px;
+				box-sizing: border-box;
+				padding: 20px;
+				padding-top: 30px;
+				box-shadow: inset 0 0 15px rgb(255, 255, 255);
+			}
+
+			.tit {
+				color: black;
+				font-size: 24px;
+				letter-spacing: 2px;
+				margin-bottom: 25px;
+				font-weight: bold;
+				display: flex;
+    			justify-content: space-between;
+    			align-items: center;
+    			width: 100%;
+			}
+
+			.container>.right {
+				width: 30%;
+			}
+
+			.container>.left {
+				height: auto;
+			}
+
+			.container>.left>.item {
+				margin-bottom: 25px;
+			}
+
+			.container>.left>.item>* {
+				background: #fff;
+				width: 100%;
+				border-radius: 5px;
+				border: none;
+				outline: none;
+				padding-left: 5px;
+				box-sizing: border-box;
+			}
+
+			.container>.left>.item>input {
+				height: 50px;
+			}
+
+			.container>.left>.item>textarea {
+				height: 200px;
+				padding-top: 10px;
+				font-size: 20px;
+			}
+
+			.btn>button {
+				border: none;
+				height: 45px;
+				border-radius: 10px;
+				width: 40%;
+				color: #fff;
+				font-weight: bold;
+				font-size: 20px;
+				letter-spacing: 4px;
+			}
+
+			.list {
+				height: 88%;
+				overflow: hidden;
+				overflow-y: auto;
+			}
+
+			.list>.item {
+				padding: 10px;
+				box-sizing: border-box;
+				margin-bottom: 25px;
+			}
+
+			.list>.item>.top>div {
+				display: flex;
+				align-items: center;
+				font-size: 14px;
+				font-weight: bold;
+				color: #fff;
+			}
+
+			.list>.item>.top>div>img {
+				width: 40px;
+				height: 40px;
+				border-radius: 100%;
+				margin-right: 5px;
+				border: 2px solid #fff;
+			}
+
+			.list>.item>.top>span {
+				font-size: 12px;
+				color: #fff;
+			}
+
+			.list>.item>.btm {
+				color: #fff;
+				margin-top: 10px;
+				font-size: 14px;
+			}
+
+			.yining {
+				box-shadow: 0 6px 5px rgba(0, 0, 0, .3);
+			}
+
+			.yinin {
+				box-shadow: 0 6px 5px rgba(0, 0, 0, 0.3);
+			}
+
+			.bg {
+				background: linear-gradient(30deg, orange, #ff67b8);
+			}
+
+			.qk {
+				 background: linear-gradient(135deg, #ff6b6b, #eeeb59); /* 修改渐变颜色 */
+				 padding: 0 25px;      /* 增加内边距 */
+    			 height: 45px;         /* 增加高度 */
+    			 font-size: 20px;      /* 增大字体 */
+    			 margin: 0;
+    			 border-radius: 10px;  /* 添加圆角 */
+    			 width: 45%;
+				 color:#fff;
+				 font-weight: bold;
+				 letter-spacing: 5px;
+				 border: none;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="box">
+			<div class="container flexsb">
+				<div class="left">
+					<div class="tit">留言建议</div>
+					<div class="item yining"><input type="text" placeholder="请输入你的昵称" class="name"></div>
+					<div class="item yinin"><textarea placeholder="请输入留言内容" class="text"></textarea></div>
+					<div class="btn flexsb">
+						<button class="yining clear bg">清空</button>
+						<button class="yining OK bg">提交</button>
+						
+					</div>
+				</div>
+				<div class="right">
+					 <div class="tit">
+						<span>留言板</span>
+						<button class="yining clear-all qk" >清空所有</button>
+					</div>
+					<div class="list">
+						<div class="item yining bg">
+							<div class="top flexsb">
+								<div>
+									<img src="img/img.jpg" alt="" />
+									<div>灵魔理</div>
+								</div>
+								<span>制作于2025.11.16</span>
+							</div>
+							<div class="btm">
+								你好！
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script>
+// API基础URL - 根据环境自动调整
+const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:3000/api' : '/api';
+
+// 页面加载时从服务器加载留言
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('🚀 页面加载完成，初始化留言板...');
+    loadMessages();
+    
+    // 提交按钮事件
+    document.querySelector('.OK').onclick = async function() {
+        let name = document.querySelector('.name').value.trim();
+        let text = document.querySelector('.text').value.trim();
+        
+        if (name === '' || text === '') {
+            showMessage('输入框不能为空！', 'error');
+            return;
+        }
+        
+        if (name.length > 20) {
+            showMessage('昵称不能超过20个字符！', 'error');
+            return;
+        }
+        
+        if (text.length > 500) {
+            showMessage('留言内容不能超过500个字符！', 'error');
+            return;
+        }
+        
+        await addMessage(name, text);
+    }
+    
+    // 清空按钮事件
+    document.querySelector('.clear').onclick = clearInput;
+    
+    // 清空所有按钮事件
+    document.querySelector('.clear-all').onclick = clearAllMessages;
+    
+    console.log('✅ 所有事件监听器已绑定');
+});
+
+// 显示消息提示
+function showMessage(message, type = 'info') {
+    // 移除已有的消息
+    const existingMessage = document.querySelector('.message-popup');
+    if (existingMessage) {
+        existingMessage.remove();
+    }
+    
+    const messageDiv = document.createElement('div');
+    messageDiv.className = `message-popup ${type}`;
+    messageDiv.innerHTML = `
+        <div class="message-content">
+            <span>${message}</span>
+            <button onclick="this.parentElement.parentElement.remove()">×</button>
+        </div>
+    `;
+    
+    // 添加样式
+    messageDiv.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: ${type === 'error' ? '#ff4757' : type === 'success' ? '#2ed573' : '#3742fa'};
+        color: white;
+        padding: 15px 20px;
+        border-radius: 8px;
+        z-index: 10000;
+        max-width: 300px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        animation: slideIn 0.3s ease-out;
+    `;
+    
+    document.body.appendChild(messageDiv);
+    
+    // 3秒后自动消失
+    setTimeout(() => {
+        if (messageDiv.parentElement) {
+            messageDiv.remove();
+        }
+    }, 3000);
+}
+
+// 添加新留言
+async function addMessage(name, text) {
+    try {
+        console.log('📝 正在发布留言...', { name, text });
+        
+        const response = await fetch(`${API_BASE}/messages`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ name, text })
+        });
+        
+        const result = await response.json();
+        
+        if (result.success) {
+            showMessage('留言发布成功！', 'success');
+            clearInput();
+            await loadMessages(); // 重新加载留言列表
+        } else {
+            showMessage(result.message || '发布失败，请重试', 'error');
+        }
+    } catch (error) {
+        console.error('❌ 发布留言失败:', error);
+        showMessage('网络错误，请检查服务器连接', 'error');
+    }
+}
+
+// 加载留言列表
+async function loadMessages() {
+    try {
+        showLoading(true);
+        console.log('📨 正在加载留言数据...');
+        
+        const response = await fetch(`${API_BASE}/messages`);
+        const result = await response.json();
+        
+        if (result.success) {
+            console.log(`✅ 加载成功，共 ${result.data.length} 条留言`);
+            renderMessages(result.data);
+        } else {
+            showMessage('加载留言失败', 'error');
+        }
+    } catch (error) {
+        console.error('❌ 加载留言失败:', error);
+        showMessage('无法连接到服务器，请确保后端服务已启动', 'error');
+        renderMessages([]); // 显示空状态
+    } finally {
+        showLoading(false);
+    }
+}
+
+// 渲染留言列表
+function renderMessages(messages) {
+    const listElement = document.querySelector('.list');
+    
+    if (!messages || messages.length === 0) {
+        listElement.innerHTML = `
+            <div class="empty-state">
+                <div style="font-size: 48px; margin-bottom: 10px;">📝</div>
+                <p style="color: white; text-align: center; margin: 0; opacity: 0.8;">还没有留言，快来第一个发言吧！</p>
+				<p style="color: white; text-align: center; margin: 0; opacity: 0.8;">（我知道做得丑，但是你让让我）</p>
+            </div>
+        `;
+        return;
+    }
+    
+    // 清空现有内容
+    listElement.innerHTML = '';
+    
+    // 倒序显示，最新的在最上面
+    messages.slice().reverse().forEach(message => {
+        const messageElement = document.createElement('div');
+        messageElement.className = 'item yining bg';
+        messageElement.innerHTML = `
+            <div class="top flexsb">
+                <div style="display: flex; align-items: center;">
+                    <div class="avatar">${message.name.charAt(0).toUpperCase()}</div>
+                    <div style="color: white; font-weight: bold; font-size: 14px;">${escapeHtml(message.name)}</div>
+                </div>
+                <span style="font-size: 12px; color: white;">发布于: ${escapeHtml(message.time)}</span>
+            </div>
+            <div class="btm" style="color: white; margin-top: 10px; font-size: 14px;">
+                ${escapeHtml(message.text)}
+            </div>
+        `;
+        listElement.appendChild(messageElement);
+    });
+}
+
+// 清空所有留言
+async function clearAllMessages() {
+    if (!confirm('确定要清空所有留言吗？此操作不可恢复！')) {
+        return;
+    }
+    
+    try {
+        console.log('🗑️ 正在清空所有留言...');
+        const response = await fetch(`${API_BASE}/messages`, {
+            method: 'DELETE'
+        });
+        
+        const result = await response.json();
+        
+        if (result.success) {
+            showMessage('已清空所有留言', 'success');
+            await loadMessages();
+        } else {
+            showMessage(result.message || '清空失败', 'error');
+        }
+    } catch (error) {
+        console.error('❌ 清空留言失败:', error);
+        showMessage('清空失败，请检查服务器连接', 'error');
+    }
+}
+
+// 显示/隐藏加载状态
+function showLoading(show) {
+    let loader = document.querySelector('.loading-indicator');
+    
+    if (show && !loader) {
+        loader = document.createElement('div');
+        loader.className = 'loading-indicator';
+        loader.innerHTML = '加载中...';
+        loader.style.cssText = `
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 16px;
+        `;
+        document.querySelector('.list').appendChild(loader);
+    } else if (!show && loader) {
+        loader.remove();
+    }
+}
+
+// 清空输入框
+function clearInput() {
+    document.querySelector('.name').value = '';
+    document.querySelector('.text').value = '';
+    showMessage('输入框已清空', 'info');
+}
+
+// 防止XSS攻击的转义函数
+function escapeHtml(unsafe) {
+    if (!unsafe) return '';
+    return unsafe
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+}
+
+// 添加滑动动画样式
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideIn {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    
+    .avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #4dc6ff, #ff67b8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        margin-right: 10px;
+        border: 2px solid #fff;
+    }
+    
+    .empty-state {
+        text-align: center;
+        padding: 40px 20px;
+    }
+    
+    .message-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .message-content button {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 18px;
+        cursor: pointer;
+        margin-left: 10px;
+        padding: 0;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+`;
+document.head.appendChild(style);
+
+console.log('🎉 前端代码初始化完成');
+	    </script>
+	</body>
+</html>

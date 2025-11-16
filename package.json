@@ -1,0 +1,20 @@
+{
+  "name": "bilibili-message-board",
+  "version": "1.0.0",
+  "description": "主角组的留言网站",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "keywords": [
+    "留言板",
+    "express",
+    "nodejs"
+  ],
+  "author": "你的名字",
+  "license": "MIT"
+}
